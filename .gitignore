@@ -1,0 +1,21 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local vector database
+chroma/
+chroma_db/
+chroma_storage/
+*.sqlite3
+
+# Streamlit secrets
+.streamlit/secrets.toml

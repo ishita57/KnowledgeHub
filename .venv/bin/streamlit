@@ -1,6 +1,0 @@
-#!/home/coder/workspace/lab-a1bf1254-assignment-hands-on-image-classification/knowledgehub/.venv/bin/python
-import sys
-from streamlit.web.cli import main
-if __name__ == '__main__':
-    sys.argv[0] = sys.argv[0].removesuffix('.exe')
-    sys.exit(main())
